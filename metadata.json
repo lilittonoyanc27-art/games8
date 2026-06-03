@@ -1,0 +1,6 @@
+{
+  "name": "Pedro's Spanish Imperfecto Sports Trainer",
+  "description": "An interactive Spanish educational app featuring 6 sports-themed games to master the Pretérito Imperfecto tense, hosted by Pedro Ramirez de Garcia de Lopez Sanchez.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
